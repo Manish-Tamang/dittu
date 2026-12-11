@@ -1,0 +1,65 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/geist';
+@import '@fontsource-variable/geist-mono';
+
+@theme {
+  --font-sans: 'Geist Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Geist Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'Geist Mono Variable', ui-monospace, monospace;
+
+  --color-brand: #0ea5e9;
+  --color-brand-ink: #0284c7;
+  --color-ink: #0a0a0a;
+  --color-muted: #737373;
+  --color-line: #e8e8e8;
+  --color-wash: #f7f7f7;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    @apply overflow-hidden bg-white font-sans text-neutral-700 antialiased select-none;
+  }
+  input,
+  textarea,
+  pre,
+  code {
+    @apply select-text;
+  }
+  ::selection {
+    @apply bg-sky-200 text-ink;
+  }
+}
+
+.btn-ink {
+  background: linear-gradient(180deg, #2a2a2a, #0a0a0a);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.18),
+    0 1px 2px rgb(0 0 0 / 0.25);
+}
+
+.sky {
+  background:
+    radial-gradient(38% 40% at 15% 20%, rgb(255 255 255 / 0.9), transparent 70%),
+    radial-gradient(34% 36% at 85% 10%, rgb(255 255 255 / 0.85), transparent 70%),
+    radial-gradient(50% 50% at 50% 100%, rgb(255 255 255 / 0.8), transparent 70%),
+    linear-gradient(180deg, #7fd8f8 0%, #b6e8fb 55%, #e8f7fd 100%);
+}
+
+.checker {
+  background-image:
+    linear-gradient(45deg, #f3f3f3 25%, transparent 25%),
+    linear-gradient(-45deg, #f3f3f3 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #f3f3f3 75%),
+    linear-gradient(-45deg, transparent 75%, #f3f3f3 75%);
+  background-size: 16px 16px;
+  background-position:
+    0 0,
+    0 8px,
+    8px -8px,
+    -8px 0;
+}
