@@ -1,0 +1,162 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/typography';
+
+@theme inline {
+  --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Satoshi', var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+@theme {
+  --color-brand: #0ea5e9;
+  --color-brand-ink: #0284c7;
+  --color-ink: #0a0a0a;
+  --color-muted: #737373;
+  --color-line: #ececec;
+  --color-wash: #f9f9f9;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white font-sans text-neutral-600 antialiased;
+  }
+  ::selection {
+    @apply bg-sky-200 text-ink;
+  }
+}
+
+@utility container-x {
+  @apply mx-auto w-full max-w-[1248px];
+}
+
+.sky {
+  background:
+    radial-gradient(38% 22% at 18% 22%, rgb(255 255 255 / 0.95), transparent 70%),
+    radial-gradient(30% 18% at 30% 30%, rgb(255 255 255 / 0.7), transparent 70%),
+    radial-gradient(34% 20% at 82% 16%, rgb(255 255 255 / 0.9), transparent 70%),
+    radial-gradient(26% 16% at 70% 26%, rgb(255 255 255 / 0.6), transparent 70%),
+    radial-gradient(60% 30% at 50% 58%, rgb(255 255 255 / 0.85), transparent 70%),
+    radial-gradient(40% 24% at 12% 70%, rgb(255 255 255 / 0.75), transparent 70%),
+    radial-gradient(40% 24% at 90% 66%, rgb(255 255 255 / 0.75), transparent 70%),
+    linear-gradient(180deg, #6fd3f7 0%, #9de2fa 38%, #cdeffc 70%, #eef9fe 100%);
+}
+.sky-clouds {
+  background-image:
+    radial-gradient(closest-side, rgb(255 255 255 / 0.9), transparent),
+    radial-gradient(closest-side, rgb(255 255 255 / 0.8), transparent),
+    radial-gradient(closest-side, rgb(255 255 255 / 0.85), transparent);
+  background-size:
+    420px 140px,
+    360px 120px,
+    520px 160px;
+  background-position:
+    6% 30%,
+    74% 12%,
+    96% 44%;
+  background-repeat: no-repeat;
+  filter: blur(6px);
+  animation: drift 40s ease-in-out infinite alternate;
+}
+@keyframes drift {
+  to {
+    background-position:
+      12% 28%,
+      68% 14%,
+      90% 46%;
+  }
+}
+
+.mesh-pink {
+  background:
+    radial-gradient(60% 80% at 15% 70%, #e2c6f5, transparent 60%),
+    radial-gradient(50% 70% at 95% 45%, #fdb6c4, transparent 60%),
+    linear-gradient(120deg, #fbe1ee, #fff6f2 55%, #fcd4dc);
+}
+.mesh-sky {
+  background:
+    radial-gradient(70% 50% at 50% 100%, #5aa8f0, transparent 60%),
+    radial-gradient(60% 40% at 30% 30%, #ffffff, transparent 60%),
+    linear-gradient(170deg, #d4f0f6, #9ddcec 55%, #b5e2f7);
+}
+.mesh-mint {
+  background:
+    radial-gradient(60% 40% at 20% 10%, #c4ebcc, transparent 60%),
+    radial-gradient(70% 50% at 70% 100%, #b9e4dc, transparent 60%),
+    linear-gradient(170deg, #e9f8ee, #f6fbf8 50%, #d3efe6);
+}
+.mesh-lime {
+  background:
+    radial-gradient(60% 70% at 80% 10%, #e7f06b, transparent 60%),
+    linear-gradient(135deg, #f1f4cf, #e3ec9a);
+}
+
+.cta-glow {
+  background:
+    radial-gradient(70% 90% at 50% 115%, #2f80ff 0%, #6bb9fb 35%, transparent 70%),
+    linear-gradient(180deg, #dff2fd, #eaf6fe);
+}
+.dots {
+  background-image: radial-gradient(rgb(255 255 255 / 0.55) 1.2px, transparent 1.4px);
+  background-size: 22px 22px;
+  mask-image: radial-gradient(60% 80% at 50% 100%, #000, transparent 75%);
+}
+
+.vault {
+  background:
+    radial-gradient(60% 60% at 50% 50%, #1c3b4a, transparent 70%),
+    radial-gradient(40% 50% at 100% 100%, #0f3550, transparent 70%),
+    #0b1418;
+}
+
+.btn-ink {
+  background: linear-gradient(180deg, #2a2a2a, #0a0a0a);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.18),
+    0 1px 2px rgb(0 0 0 / 0.25);
+}
+
+.link-dotted {
+  @apply text-brand-ink underline decoration-dotted decoration-1 underline-offset-4 hover:decoration-solid;
+}
+
+.docs-prose {
+  @apply prose max-w-none prose-neutral;
+  @apply prose-headings:scroll-mt-20 prose-headings:font-display prose-headings:font-medium prose-headings:tracking-tight prose-headings:text-ink;
+  @apply prose-h2:mt-12 prose-h2:border-t prose-h2:border-neutral-200 prose-h2:pt-10 prose-h2:text-2xl;
+  @apply prose-a:text-brand-ink prose-a:decoration-sky-300 prose-a:underline-offset-4 hover:prose-a:decoration-brand-ink;
+  @apply prose-strong:text-ink prose-th:text-neutral-700 prose-td:text-neutral-600;
+}
+.docs-prose :where(p, li) {
+  @apply text-neutral-600;
+}
+.docs-prose :not(pre) > code {
+  @apply rounded-md border border-neutral-200 bg-neutral-50 px-1.5 py-0.5 text-[0.85em] font-normal text-neutral-800;
+}
+.docs-prose :not(pre) > code::before,
+.docs-prose :not(pre) > code::after {
+  content: none;
+}
+.docs-prose pre {
+  @apply rounded-xl border border-neutral-200 text-[0.8125rem]/6;
+  background-color: var(--color-neutral-950) !important;
+}
+.docs-prose table {
+  @apply block overflow-x-auto text-sm;
+}
+.docs-prose td code {
+  @apply whitespace-nowrap;
+}
+.docs-prose th,
+.docs-prose td {
+  @apply px-3 py-2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sky-clouds {
+    animation: none;
+  }
+}
