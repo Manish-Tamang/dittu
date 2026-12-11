@@ -14,6 +14,8 @@ export const AUTHOR = {
     'https://manishtamang.com',
   ],
 };
+export const SITE_URL = process.env.SITE_URL ?? 'https://dittu.manishtamang.com';
+
 export const SITE = {
   name: 'dittu',
   tagline: 'Clone any website into Next.js or Astro',
@@ -21,7 +23,12 @@ export const SITE = {
     'Turn any website into an editable Next.js or Astro project, verified pixel by pixel. One CLI, one MCP server, and skills for your coding agent.',
 };
 
-export const steps = [
+export interface Step {
+  title: string;
+  body: string;
+}
+
+export const steps: Step[] = [
   {
     title: 'Capture',
     body: 'Chromium loads the page and scrolls it so lazy content and scroll reveals fire, then freezes JS timers so carousels hold still. A second render at 390px records layout that JS computes per viewport.',
@@ -52,9 +59,15 @@ export const steps = [
   },
 ];
 
-export type Support = 'yes' | 'partial' | 'no';
+export type SupportLevel = 'yes' | 'partial' | 'no';
 
-export const support: { site: string; level: Support; note: string }[] = [
+export interface SupportRow {
+  site: string;
+  level: SupportLevel;
+  note: string;
+}
+
+export const support: SupportRow[] = [
   { site: 'Marketing sites, landing pages, portfolios, docs', level: 'yes', note: '99%+ typical' },
   { site: 'Next.js / React / Vue / Svelte / Astro builds', level: 'yes', note: 'Post-hydration DOM' },
   { site: 'Tailwind, CSS modules, styled-components, emotion', level: 'yes', note: 'Original CSS kept' },
@@ -71,21 +84,12 @@ export const support: { site: string; level: Support; note: string }[] = [
   { site: 'Pages behind login or bot protection', level: 'no', note: 'Not supported' },
 ];
 
-export const benchmarks = [
-  { site: 'gole.codes', stack: 'Next.js, heavy animation', desktop: '99.95%', mobile: '99.89%', built: 'Same' },
-  { site: 'nextjs.org', stack: 'Next.js', desktop: '99.79%', mobile: '99.99%', built: '99.78–99.79%' },
-  { site: 'ui.shadcn.com', stack: 'Next.js + Tailwind', desktop: '100.00%', mobile: '100.00%', built: '100.00%' },
-  { site: 'astro.build', stack: 'Astro', desktop: '100.00%', mobile: '100.00%', built: '—' },
-  {
-    site: 'manishtamang.com',
-    stack: 'Next.js, 3 pages',
-    desktop: '99.89–99.99%',
-    mobile: '99.80–100%',
-    built: 'Same',
-  },
-];
+export interface FaqItem {
+  q: string;
+  a: string;
+}
 
-export const faq = [
+export const faq: FaqItem[] = [
   {
     q: 'Does it copy the backend?',
     a: 'No. Data fetching, auth, APIs and form handling are not copied. You get the frontend, ready to wire to your own logic.',
@@ -107,3 +111,11 @@ export const faq = [
     a: "Technically, mostly yes. Legally, no: cloning a site doesn't give you rights to its brand, copy, images or code. dittu is for learning, prototyping, design references and migrating sites you own.",
   },
 ];
+
+export const docSections = [
+  { title: 'Getting started', docs: ['installation', 'cli', 'mcp'] },
+  { title: 'Concepts', docs: ['architecture', 'fidelity', 'tailwind'] },
+  { title: 'Project', docs: ['testing', 'roadmap'] },
+] as const satisfies readonly { title: string; docs: readonly string[] }[];
+
+export const DOCS_SOURCE = { repo: 'Manish-Tamang/dittu', dir: 'docs', branch: 'main' } as const;
