@@ -1,0 +1,2014 @@
+[
+  {
+    "slug": "usefathom-com",
+    "host": "usefathom.com",
+    "url": "https://usefathom.com/",
+    "title": "Fathom Analytics: Privacy-First Google Analytics Alternative",
+    "pages": 1,
+    "frameworks": [
+      "astro"
+    ],
+    "clonedAt": "2026-12-02T18:01:06.923Z",
+    "scores": {
+      "desktop": 96.55,
+      "mobile": 99.98,
+      "built": null
+    },
+    "images": {
+      "thumb": "/showcase/usefathom-com.jpg",
+      "full": "/showcase/usefathom-com-full.jpg",
+      "mobile": "/showcase/usefathom-com-mobile.jpg"
+    },
+    "system": {
+      "pageHeight": 8259,
+      "palette": [
+        {
+          "hex": "#ffffff",
+          "role": "Background",
+          "share": 52.1
+        },
+        {
+          "hex": "#242925",
+          "role": "Text",
+          "share": 19.1
+        },
+        {
+          "hex": "#4e5551",
+          "role": "Muted text",
+          "share": 69.7
+        },
+        {
+          "hex": "#f4f6f5",
+          "role": "Surface",
+          "share": 43.5
+        },
+        {
+          "hex": "#eceeed",
+          "role": "Surface",
+          "share": 3.4
+        },
+        {
+          "hex": "#969c98",
+          "role": "Border",
+          "share": 65
+        },
+        {
+          "hex": "#6a51ec",
+          "role": "Accent",
+          "share": 5.3
+        },
+        {
+          "hex": "#ff5f57",
+          "role": "Accent",
+          "share": 0
+        },
+        {
+          "hex": "#febc2e",
+          "role": "Accent",
+          "share": 0
+        },
+        {
+          "hex": "#28c840",
+          "role": "Accent",
+          "share": 0
+        }
+      ],
+      "fonts": [
+        {
+          "family": "sw",
+          "stack": "-apple-system, BlinkMacSystemFont, sw, Helvetica, Arial, sans-serif",
+          "share": 86.5,
+          "weights": [
+            400,
+            500,
+            600,
+            700
+          ]
+        },
+        {
+          "family": "jb",
+          "stack": "jb, ui-monospace, monospace",
+          "share": 13.5,
+          "weights": [
+            400,
+            600
+          ]
+        }
+      ],
+      "scale": [
+        {
+          "size": 52,
+          "weight": 700,
+          "family": "sw",
+          "lineHeight": "0.95",
+          "letterSpacing": "-1.3px",
+          "tag": "h1",
+          "sample": "The simple, alternative to Google Analytics"
+        },
+        {
+          "size": 40,
+          "weight": 700,
+          "family": "sw",
+          "lineHeight": "0.95",
+          "letterSpacing": "-0.6px",
+          "tag": "h2",
+          "sample": "Trusted by 1,000,000+ websites and counting"
+        },
+        {
+          "size": 27,
+          "weight": 400,
+          "family": "sw",
+          "lineHeight": "1.45",
+          "letterSpacing": "-0.408px",
+          "tag": "p",
+          "sample": "For the longest time, website analytics software was seriously b"
+        },
+        {
+          "size": 24,
+          "weight": 700,
+          "family": "sw",
+          "lineHeight": "1.25",
+          "letterSpacing": "0",
+          "tag": "h2",
+          "sample": "European analytics"
+        },
+        {
+          "size": 18,
+          "weight": 400,
+          "family": "sw",
+          "lineHeight": "1.60",
+          "letterSpacing": "0",
+          "tag": "p",
+          "sample": "See where visitors come from, which pages they read, and what co"
+        }
+      ],
+      "radii": [
+        {
+          "value": "full",
+          "count": 18
+        },
+        {
+          "value": "12px",
+          "count": 10
+        },
+        {
+          "value": "6px",
+          "count": 9
+        },
+        {
+          "value": "14px",
+          "count": 2
+        },
+        {
+          "value": "10px",
+          "count": 1
+        }
+      ],
+      "shadows": [
+        {
+          "value": "rgba(0, 0, 0, 0.18) 0px 0px 0px 0.5px inset",
+          "count": 3
+        },
+        {
+          "value": "rgba(56, 46, 107, 0.18) 0px 14px 36px -10px",
+          "count": 1
+        }
+      ]
+    }
+  },
+  {
+    "slug": "manishtamang-com",
+    "host": "manishtamang.com",
+    "url": "https://manishtamang.com",
+    "title": "Manish Tamang (@golecodes) - Developer & Designer from Nepal",
+    "pages": 1,
+    "frameworks": [],
+    "clonedAt": "2026-11-29T18:29:40.724Z",
+    "scores": {
+      "desktop": 99.89,
+      "mobile": 100,
+      "built": null
+    },
+    "images": {
+      "thumb": "/showcase/manishtamang-com.jpg",
+      "full": "/showcase/manishtamang-com-full.jpg",
+      "mobile": "/showcase/manishtamang-com-mobile.jpg"
+    },
+    "system": {
+      "pageHeight": 3403,
+      "palette": [
+        {
+          "hex": "#f8fbf8",
+          "role": "Background",
+          "share": 39.1
+        },
+        {
+          "hex": "#2a2d2d",
+          "role": "Text",
+          "share": 46.9
+        },
+        {
+          "hex": "#626a6a",
+          "role": "Muted text",
+          "share": 37.4
+        },
+        {
+          "hex": "#eef0f0",
+          "role": "Surface",
+          "share": 17.4
+        },
+        {
+          "hex": "#d7dada",
+          "role": "Border",
+          "share": 50.7
+        },
+        {
+          "hex": "#ffd86e",
+          "role": "Accent",
+          "share": 3.5
+        },
+        {
+          "hex": "#4f4132",
+          "role": "Accent",
+          "share": 3.2
+        },
+        {
+          "hex": "#352600",
+          "role": "Accent",
+          "share": 3.1
+        },
+        {
+          "hex": "#9ac372",
+          "role": "Accent",
+          "share": 2.5
+        }
+      ],
+      "fonts": [
+        {
+          "family": "Inter",
+          "stack": "Inter-2a42a328e080bfcf, \"Inter-2a42a328e080bfcf fallback: Arial\", ui-sans-serif, system-ui, sans-serif",
+          "share": 97.2,
+          "weights": [
+            300,
+            400,
+            500,
+            560,
+            600,
+            700
+          ]
+        },
+        {
+          "family": "MyFont",
+          "stack": "MyFont-2f07b50cffecfa04, \"MyFont-2f07b50cffecfa04 fallback: Arial\", ui-sans-serif, sans-serif",
+          "share": 2.8,
+          "weights": [
+            400
+          ]
+        }
+      ],
+      "scale": [
+        {
+          "size": 56,
+          "weight": 400,
+          "family": "MyFont",
+          "lineHeight": "1.11",
+          "letterSpacing": "-1.232px",
+          "tag": "span",
+          "sample": "Manish Tamang"
+        },
+        {
+          "size": 28,
+          "weight": 300,
+          "family": "Inter",
+          "lineHeight": "1.21",
+          "letterSpacing": "-0.7px",
+          "tag": "blockquote",
+          "sample": "I don't mind stealin' breadFrom the mouths of decadentsBut I can"
+        },
+        {
+          "size": 22,
+          "weight": 400,
+          "family": "MyFont",
+          "lineHeight": "1.36",
+          "letterSpacing": "-0.396px",
+          "tag": "p",
+          "sample": "Welcome to my corner on the internet :)"
+        },
+        {
+          "size": 17,
+          "weight": 400,
+          "family": "Inter",
+          "lineHeight": "1.47",
+          "letterSpacing": "-0.176px",
+          "tag": "p",
+          "sample": "View photos"
+        },
+        {
+          "size": 14,
+          "weight": 400,
+          "family": "Inter",
+          "lineHeight": "1.57",
+          "letterSpacing": "-0.084px",
+          "tag": "a",
+          "sample": "Skip to content"
+        }
+      ],
+      "radii": [
+        {
+          "value": "full",
+          "count": 31
+        },
+        {
+          "value": "4px",
+          "count": 27
+        },
+        {
+          "value": "6px",
+          "count": 5
+        },
+        {
+          "value": "8px",
+          "count": 5
+        },
+        {
+          "value": "13px",
+          "count": 1
+        },
+        {
+          "value": "1px",
+          "count": 1
+        }
+      ],
+      "shadows": [
+        {
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px 25px 50px -12px",
+          "count": 3
+        },
+        {
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.08) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+          "count": 1
+        },
+        {
+          "value": "rgba(0, 0, 0, 0.18) 0px 4px 18px 0px, rgb(255, 255, 255) 0px 1px 0px 0px inset",
+          "count": 1
+        }
+      ]
+    }
+  },
+  {
+    "slug": "aside-com",
+    "host": "aside.com",
+    "url": "https://aside.com",
+    "title": "Aside | The browser built to do real work for you",
+    "pages": 1,
+    "frameworks": [
+      "astro"
+    ],
+    "clonedAt": "2026-11-29T18:25:52.615Z",
+    "scores": {
+      "desktop": 98.98,
+      "mobile": 49.11,
+      "built": null
+    },
+    "images": {
+      "thumb": "/showcase/aside-com.jpg",
+      "full": "/showcase/aside-com-full.jpg",
+      "mobile": "/showcase/aside-com-mobile.jpg"
+    },
+    "system": {
+      "pageHeight": 7549,
+      "palette": [
+        {
+          "hex": "#ffffff",
+          "role": "Background",
+          "share": 39
+        },
+        {
+          "hex": "#0a0a0a",
+          "role": "Text",
+          "share": 8.7
+        },
+        {
+          "hex": "#737373",
+          "role": "Muted text",
+          "share": 52.8
+        },
+        {
+          "hex": "#f5f5f5",
+          "role": "Surface",
+          "share": 35.3
+        },
+        {
+          "hex": "#0084d1",
+          "role": "Accent",
+          "share": 2.8
+        },
+        {
+          "hex": "#ffb900",
+          "role": "Accent",
+          "share": 0
+        },
+        {
+          "hex": "#00c950",
+          "role": "Accent",
+          "share": 0
+        },
+        {
+          "hex": "#ff6467",
+          "role": "Accent",
+          "share": 0
+        }
+      ],
+      "fonts": [
+        {
+          "family": "Geist",
+          "stack": "Geist, \"Geist Fallback\"",
+          "share": 83.3,
+          "weights": [
+            400,
+            450,
+            500
+          ]
+        },
+        {
+          "family": "displayFont",
+          "stack": "displayFont, \"displayFont Fallback\"",
+          "share": 16.7,
+          "weights": [
+            400,
+            450,
+            500,
+            550
+          ]
+        }
+      ],
+      "scale": [
+        {
+          "size": 48,
+          "weight": 400,
+          "family": "displayFont",
+          "lineHeight": "1.08",
+          "letterSpacing": "-0.48px",
+          "tag": "span",
+          "sample": "The most intelligent AI assistant, but it’s a browser."
+        },
+        {
+          "size": 44,
+          "weight": 450,
+          "family": "displayFont",
+          "lineHeight": "1.09",
+          "letterSpacing": "0",
+          "tag": "span",
+          "sample": "Anything you do in a browser,Aside can do for you."
+        },
+        {
+          "size": 30,
+          "weight": 500,
+          "family": "displayFont",
+          "lineHeight": "1.33",
+          "letterSpacing": "0",
+          "tag": "h3",
+          "sample": "The browser agent."
+        },
+        {
+          "size": 20,
+          "weight": 400,
+          "family": "displayFont",
+          "lineHeight": "1.40",
+          "letterSpacing": "0",
+          "tag": "p",
+          "sample": "They never complete a task. They say “I can’t do this” every tim"
+        },
+        {
+          "size": 18,
+          "weight": 400,
+          "family": "Geist",
+          "lineHeight": "1.56",
+          "letterSpacing": "0",
+          "tag": "p",
+          "sample": "Unlike other AI agents that rely on integrations, Aside just use"
+        },
+        {
+          "size": 16,
+          "weight": 400,
+          "family": "Geist",
+          "lineHeight": "1.50",
+          "letterSpacing": "0",
+          "tag": "p",
+          "sample": "Aside signs in and works across your email, dashboards, and inte"
+        },
+        {
+          "size": 14,
+          "weight": 400,
+          "family": "Geist",
+          "lineHeight": "1.40",
+          "letterSpacing": "-0.14px",
+          "tag": "div",
+          "sample": "cancel all unused subscriptions and request refunds"
+        }
+      ],
+      "radii": [
+        {
+          "value": "full",
+          "count": 38
+        },
+        {
+          "value": "11px",
+          "count": 26
+        },
+        {
+          "value": "8px",
+          "count": 24
+        },
+        {
+          "value": "17px",
+          "count": 16
+        },
+        {
+          "value": "34px",
+          "count": 2
+        },
+        {
+          "value": "22px",
+          "count": 2
+        }
+      ],
+      "shadows": [
+        {
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, lab(2.75381 0 0 / 0.1) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.05) 0px 3px 5px 0px inset",
+          "count": 6
+        },
+        {
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, lab(2.75381 0 0 / 0.15) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+          "count": 4
+        },
+        {
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px",
+          "count": 3
+        }
+      ]
+    }
+  },
+  {
+    "slug": "wrangle-ai",
+    "host": "wrangle.ai",
+    "url": "https://wrangle.ai/",
+    "title": "Wrangle — AI Sourcing & Outbound Recruiting Platform",
+    "pages": 5,
+    "frameworks": [
+      "astro"
+    ],
+    "clonedAt": "2026-11-27T14:10:00.746Z",
+    "scores": {
+      "desktop": 99.83,
+      "mobile": 96.65,
+      "built": null
+    },
+    "images": {
+      "thumb": "/showcase/wrangle-ai.jpg",
+      "full": "/showcase/wrangle-ai-full.jpg",
+      "mobile": "/showcase/wrangle-ai-mobile.jpg"
+    },
+    "system": {
+      "pageHeight": 8379,
+      "palette": [
+        {
+          "hex": "#ffffff",
+          "role": "Background",
+          "share": 78.9
+        },
+        {
+          "hex": "#4a4a4a",
+          "role": "Text",
+          "share": 21
+        },
+        {
+          "hex": "#7b7b7b",
+          "role": "Muted text",
+          "share": 56.6
+        },
+        {
+          "hex": "#f6f6f6",
+          "role": "Surface",
+          "share": 13.5
+        },
+        {
+          "hex": "#d9f0e0",
+          "role": "Surface",
+          "share": 1.5
+        },
+        {
+          "hex": "#eeeeee",
+          "role": "Border",
+          "share": 99.6
+        },
+        {
+          "hex": "#2dd4bf",
+          "role": "Accent",
+          "share": 0.3
+        },
+        {
+          "hex": "#e9a23b",
+          "role": "Accent",
+          "share": 0.3
+        },
+        {
+          "hex": "#60a5fa",
+          "role": "Accent",
+          "share": 0.3
+        },
+        {
+          "hex": "#fbbf24",
+          "role": "Accent",
+          "share": 0.2
+        }
+      ],
+      "fonts": [
+        {
+          "family": "ui-sans-serif",
+          "stack": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "share": 100.8,
+          "weights": [
+            400,
+            500
+          ]
+        }
+      ],
+      "scale": [
+        {
+          "size": 58,
+          "weight": 500,
+          "family": "ui-sans-serif",
+          "lineHeight": "1.02",
+          "letterSpacing": "-1.74px",
+          "tag": "h1",
+          "sample": "Built for top talent teams."
+        },
+        {
+          "size": 44,
+          "weight": 500,
+          "family": "ui-sans-serif",
+          "lineHeight": "1.08",
+          "letterSpacing": "-1.32px",
+          "tag": "h2",
+          "sample": "The most accurate people search in the world"
+        },
+        {
+          "size": 40,
+          "weight": 500,
+          "family": "ui-sans-serif",
+          "lineHeight": "1.25",
+          "letterSpacing": "-1.2px",
+          "tag": "h2",
+          "sample": "Frequently asked questions"
+        },
+        {
+          "size": 36,
+          "weight": 500,
+          "family": "ui-sans-serif",
+          "lineHeight": "1.50",
+          "letterSpacing": "-1.44px",
+          "tag": "div",
+          "sample": "91.1%"
+        },
+        {
+          "size": 28,
+          "weight": 400,
+          "family": "ui-sans-serif",
+          "lineHeight": "1.40",
+          "letterSpacing": "-0.56px",
+          "tag": "blockquote",
+          "sample": "“I am saving anywhere between $50,000-$60,000 per hire.”"
+        },
+        {
+          "size": 26,
+          "weight": 500,
+          "family": "ui-sans-serif",
+          "lineHeight": "1.10",
+          "letterSpacing": "-0.52px",
+          "tag": "h3",
+          "sample": "Your 24/7 sourcing agent"
+        },
+        {
+          "size": 20,
+          "weight": 500,
+          "family": "ui-sans-serif",
+          "lineHeight": "1.25",
+          "letterSpacing": "-0.4px",
+          "tag": "h3",
+          "sample": "Search in full sentences"
+        }
+      ],
+      "radii": [
+        {
+          "value": "8px",
+          "count": 51
+        },
+        {
+          "value": "12px",
+          "count": 46
+        },
+        {
+          "value": "full",
+          "count": 23
+        },
+        {
+          "value": "6px",
+          "count": 16
+        },
+        {
+          "value": "4px",
+          "count": 12
+        },
+        {
+          "value": "10px",
+          "count": 3
+        }
+      ],
+      "shadows": [
+        {
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+          "count": 22
+        },
+        {
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(28, 42, 35, 0.18) 0px 18px 50px 0px",
+          "count": 3
+        },
+        {
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+          "count": 1
+        }
+      ]
+    }
+  },
+  {
+    "slug": "browserbase-com",
+    "host": "browserbase.com",
+    "url": "https://www.browserbase.com/",
+    "title": "Browserbase",
+    "pages": 1,
+    "frameworks": [
+      "next",
+      "astro"
+    ],
+    "clonedAt": "2026-11-23T16:48:35.190Z",
+    "scores": {
+      "desktop": 99.43,
+      "mobile": 98.98,
+      "built": null
+    },
+    "images": {
+      "thumb": "/showcase/browserbase-com.jpg",
+      "full": "/showcase/browserbase-com-full.jpg",
+      "mobile": "/showcase/browserbase-com-mobile.jpg"
+    },
+    "system": {
+      "pageHeight": 8129,
+      "palette": [
+        {
+          "hex": "#ffffff",
+          "role": "Background",
+          "share": 74.1
+        },
+        {
+          "hex": "#000000",
+          "role": "Text",
+          "share": 67.3
+        },
+        {
+          "hex": "#686562",
+          "role": "Muted text",
+          "share": 25.2
+        },
+        {
+          "hex": "#c5d3e8",
+          "role": "Border",
+          "share": 76.1
+        },
+        {
+          "hex": "#ff4500",
+          "role": "Accent",
+          "share": 8.4
+        },
+        {
+          "hex": "#5a78af",
+          "role": "Accent",
+          "share": 0.1
+        },
+        {
+          "hex": "#00b0ff",
+          "role": "Accent",
+          "share": 0
+        }
+      ],
+      "fonts": [
+        {
+          "family": "plain",
+          "stack": "plain, \"plain Fallback\", system-ui, Arial, sans-serif",
+          "share": 72.3,
+          "weights": [
+            400,
+            500
+          ]
+        },
+        {
+          "family": "gtStandardMono",
+          "stack": "gtStandardMono, \"gtStandardMono Fallback\", ui-monospace, \"Cascadia Code\", \"Source Code Pro\", Menlo, Consolas, \"DejaVu Sans Mono\", monospace",
+          "share": 17.5,
+          "weights": [
+            400,
+            500
+          ]
+        },
+        {
+          "family": "gtPlanar",
+          "stack": "gtPlanar, \"gtPlanar Fallback\", system-ui, Arial, sans-serif",
+          "share": 10.2,
+          "weights": [
+            400,
+            500
+          ]
+        }
+      ],
+      "scale": [
+        {
+          "size": 102,
+          "weight": 500,
+          "family": "gtPlanar",
+          "lineHeight": "1.10",
+          "letterSpacing": "0",
+          "tag": "span",
+          "sample": "10,000"
+        },
+        {
+          "size": 45,
+          "weight": 500,
+          "family": "gtPlanar",
+          "lineHeight": "1.15",
+          "letterSpacing": "-0.9px",
+          "tag": "span",
+          "sample": "Give your agents access to the whole web."
+        },
+        {
+          "size": 36,
+          "weight": 500,
+          "family": "gtPlanar",
+          "lineHeight": "1.05",
+          "letterSpacing": "-0.36px",
+          "tag": "span",
+          "sample": "See what on the web."
+        },
+        {
+          "size": 20,
+          "weight": 500,
+          "family": "plain",
+          "lineHeight": "1.16",
+          "letterSpacing": "0.4px",
+          "tag": "p",
+          "sample": "Browserbase makes the web as reliable and programmable as APIs"
+        },
+        {
+          "size": 16,
+          "weight": 400,
+          "family": "plain",
+          "lineHeight": "1.20",
+          "letterSpacing": "0.16px",
+          "tag": "p",
+          "sample": "Web search, built for agents. Let your Agent quickly find releva"
+        },
+        {
+          "size": 14,
+          "weight": 500,
+          "family": "gtStandardMono",
+          "lineHeight": "1.20",
+          "letterSpacing": "0.84px",
+          "tag": "span",
+          "sample": "Read the story"
+        },
+        {
+          "size": 12,
+          "weight": 400,
+          "family": "gtStandardMono",
+          "lineHeight": "1.40",
+          "letterSpacing": "0.596364px",
+          "tag": "span",
+          "sample": "Research"
+        }
+      ],
+      "radii": [
+        {
+          "value": "full",
+          "count": 10
+        },
+        {
+          "value": "4px",
+          "count": 5
+        },
+        {
+          "value": "12px",
+          "count": 1
+        }
+      ],
+      "shadows": [
+        {
+          "value": "rgba(0, 0, 0, 0.15) 0px 3.97576px 7.95152px 0px",
+          "count": 4
+        },
+        {
+          "value": "rgb(197, 211, 232) 0px -1px 0px 0px inset",
+          "count": 1
+        }
+      ]
+    }
+  },
+  {
+    "slug": "abhisekmishra-com",
+    "host": "abhisekmishra.com",
+    "url": "https://www.abhisekmishra.com/",
+    "title": "Abhisek Mishra",
+    "pages": 10,
+    "frameworks": [
+      "astro"
+    ],
+    "clonedAt": "2026-11-03T05:59:25.183Z",
+    "scores": {
+      "desktop": 98.52,
+      "mobile": 93.58,
+      "built": null
+    },
+    "images": {
+      "thumb": "/showcase/abhisekmishra-com.jpg",
+      "full": "/showcase/abhisekmishra-com-full.jpg",
+      "mobile": "/showcase/abhisekmishra-com-mobile.jpg"
+    },
+    "system": {
+      "pageHeight": 1965,
+      "palette": [
+        {
+          "hex": "#ffffff",
+          "role": "Background",
+          "share": 53.4
+        },
+        {
+          "hex": "#1a1a1a",
+          "role": "Text",
+          "share": 23.6
+        },
+        {
+          "hex": "#3d3d3d",
+          "role": "Muted text",
+          "share": 52
+        },
+        {
+          "hex": "#e5e5e5",
+          "role": "Surface",
+          "share": 30.8
+        },
+        {
+          "hex": "#f7f7f7",
+          "role": "Surface",
+          "share": 15.8
+        },
+        {
+          "hex": "#34c759",
+          "role": "Accent",
+          "share": 0
+        }
+      ],
+      "fonts": [
+        {
+          "family": "Geist",
+          "stack": "Geist, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "share": 96.5,
+          "weights": [
+            400,
+            480,
+            560
+          ]
+        },
+        {
+          "family": "Geist Mono",
+          "stack": "\"Geist Mono\", ui-monospace, \"SF Mono\", monospace",
+          "share": 3.5,
+          "weights": [
+            400
+          ]
+        }
+      ],
+      "scale": [
+        {
+          "size": 24,
+          "weight": 480,
+          "family": "Geist",
+          "lineHeight": "1.33",
+          "letterSpacing": "-0.240002px",
+          "tag": "span",
+          "sample": "Designing and building things to spark delight"
+        },
+        {
+          "size": 14,
+          "weight": 400,
+          "family": "Geist",
+          "lineHeight": "1.57",
+          "letterSpacing": "0",
+          "tag": "a",
+          "sample": "Home"
+        },
+        {
+          "size": 12,
+          "weight": 400,
+          "family": "Geist",
+          "lineHeight": "1.57",
+          "letterSpacing": "0",
+          "tag": "p",
+          "sample": "I love plants, so hey, welcome to my blog."
+        }
+      ],
+      "radii": [
+        {
+          "value": "16px",
+          "count": 7
+        },
+        {
+          "value": "12px",
+          "count": 6
+        },
+        {
+          "value": "full",
+          "count": 1
+        }
+      ],
+      "shadows": [
+        {
+          "value": "rgb(255, 255, 255) 0px 0px 0px 2px, rgba(26, 26, 26, 0.06) 0px 2px 5px 0px, rgba(26, 26, 26, 0.1) 0px 10px 22px 0px",
+          "count": 3
+        },
+        {
+          "value": "rgba(52, 199, 89, 0.5) 0px 0px 6px 2px",
+          "count": 1
+        }
+      ]
+    }
+  },
+  {
+    "slug": "design-development-studio-template-vercel-app",
+    "host": "design-development-studio-template.vercel.app",
+    "url": "https://design-development-studio-template.vercel.app/",
+    "title": "Mainline Studio - Design-led websites that earn trust",
+    "pages": 1,
+    "frameworks": [
+      "next",
+      "astro"
+    ],
+    "clonedAt": "2026-10-28T18:40:22.254Z",
+    "scores": {
+      "desktop": 99.42,
+      "mobile": 97.93,
+      "built": 97.93
+    },
+    "images": {
+      "thumb": "/showcase/design-development-studio-template-vercel-app.jpg",
+      "full": "/showcase/design-development-studio-template-vercel-app-full.jpg",
+      "mobile": "/showcase/design-development-studio-template-vercel-app-mobile.jpg"
+    },
+    "system": {
+      "pageHeight": 8198,
+      "palette": [
+        {
+          "hex": "#ffffff",
+          "role": "Background",
+          "share": 33.6
+        },
+        {
+          "hex": "#252525",
+          "role": "Text",
+          "share": 15
+        },
+        {
+          "hex": "#f3f4f6",
+          "role": "Surface",
+          "share": 16.4
+        },
+        {
+          "hex": "#e5e5e5",
+          "role": "Surface",
+          "share": 1.3
+        },
+        {
+          "hex": "#2667ff",
+          "role": "Accent",
+          "share": 4.9
+        },
+        {
+          "hex": "#fb2c36",
+          "role": "Accent",
+          "share": 0
+        },
+        {
+          "hex": "#10a37f",
+          "role": "Accent",
+          "share": 0
+        },
+        {
+          "hex": "#00bc7d",
+          "role": "Accent",
+          "share": 0
+        }
+      ],
+      "fonts": [
+        {
+          "family": "Inter",
+          "stack": "Inter, \"Inter Fallback\"",
+          "share": 69.3,
+          "weights": [
+            400,
+            500,
+            600,
+            700
+          ]
+        },
+        {
+          "family": "Geist",
+          "stack": "Geist, \"Geist Fallback\"",
+          "share": 30.5,
+          "weights": [
+            400,
+            500,
+            600
+          ]
+        },
+        {
+          "family": "Geist Mono",
+          "stack": "\"Geist Mono\", \"Geist Mono Fallback\"",
+          "share": 0.7,
+          "weights": [
+            500
+          ]
+        }
+      ],
+      "scale": [
+        {
+          "size": 36,
+          "weight": 600,
+          "family": "Geist",
+          "lineHeight": "1.38",
+          "letterSpacing": "-0.9px",
+          "tag": "h1",
+          "sample": "Design-led websites that in the first scroll"
+        },
+        {
+          "size": 30,
+          "weight": 700,
+          "family": "Inter",
+          "lineHeight": "1.20",
+          "letterSpacing": "0",
+          "tag": "p",
+          "sample": "2,500"
+        },
+        {
+          "size": 24,
+          "weight": 600,
+          "family": "Geist",
+          "lineHeight": "1.33",
+          "letterSpacing": "-0.6px",
+          "tag": "h2",
+          "sample": "A process tuned for"
+        },
+        {
+          "size": 20,
+          "weight": 600,
+          "family": "Geist",
+          "lineHeight": "1.40",
+          "letterSpacing": "-0.5px",
+          "tag": "h2",
+          "sample": "Designing"
+        },
+        {
+          "size": 18,
+          "weight": 500,
+          "family": "Geist",
+          "lineHeight": "1.56",
+          "letterSpacing": "-0.36px",
+          "tag": "span",
+          "sample": "I'd"
+        },
+        {
+          "size": 16,
+          "weight": 400,
+          "family": "Inter",
+          "lineHeight": "1.50",
+          "letterSpacing": "0",
+          "tag": "p",
+          "sample": "Mainline is a design and development studio. We build custom sit"
+        },
+        {
+          "size": 4,
+          "weight": 500,
+          "family": "Inter",
+          "lineHeight": "1.00",
+          "letterSpacing": "0",
+          "tag": "span",
+          "sample": "AirPods Pro"
+        }
+      ],
+      "radii": [
+        {
+          "value": "full",
+          "count": 104
+        },
+        {
+          "value": "2px",
+          "count": 78
+        },
+        {
+          "value": "6px",
+          "count": 51
+        },
+        {
+          "value": "4px",
+          "count": 22
+        },
+        {
+          "value": "16px",
+          "count": 20
+        },
+        {
+          "value": "8px",
+          "count": 17
+        }
+      ],
+      "shadows": [
+        {
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 0.5px 0.5px 0px, rgb(255, 255, 255) 0px 0.5px 0px 0px inset",
+          "count": 78
+        },
+        {
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.1) 0px 4px 6px -4px",
+          "count": 27
+        },
+        {
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.1) 0px 0px 0px 1px, oklab(0 0 0 / 0.1) 0px 1px 3px 0px, oklab(0 0 0 / 0.1) 0px 1px 2px -1px",
+          "count": 26
+        }
+      ]
+    }
+  },
+  {
+    "slug": "dub-co",
+    "host": "dub.co",
+    "url": "https://dub.co/home",
+    "title": "Dub - The Modern Link Attribution Platform",
+    "pages": 1,
+    "frameworks": [
+      "next",
+      "astro"
+    ],
+    "clonedAt": "2026-10-21T16:45:47.378Z",
+    "scores": {
+      "desktop": 99.95,
+      "mobile": 99.89,
+      "built": 99.89
+    },
+    "images": {
+      "thumb": "/showcase/dub-co.jpg",
+      "full": "/showcase/dub-co-full.jpg",
+      "mobile": "/showcase/dub-co-mobile.jpg"
+    },
+    "system": {
+      "pageHeight": 12225,
+      "palette": [
+        {
+          "hex": "#ffffff",
+          "role": "Background",
+          "share": 52.4
+        },
+        {
+          "hex": "#171717",
+          "role": "Text",
+          "share": 26.1
+        },
+        {
+          "hex": "#737373",
+          "role": "Muted text",
+          "share": 26.9
+        },
+        {
+          "hex": "#e5e5e5",
+          "role": "Surface",
+          "share": 7.3
+        },
+        {
+          "hex": "#f5f5f5",
+          "role": "Surface",
+          "share": 5.9
+        },
+        {
+          "hex": "#2563eb",
+          "role": "Accent",
+          "share": 2.3
+        },
+        {
+          "hex": "#22863a",
+          "role": "Accent",
+          "share": 1.8
+        },
+        {
+          "hex": "#d32f2f",
+          "role": "Accent",
+          "share": 1.3
+        },
+        {
+          "hex": "#166534",
+          "role": "Accent",
+          "share": 1
+        }
+      ],
+      "fonts": [
+        {
+          "family": "Inter",
+          "stack": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+          "share": 97.3,
+          "weights": [
+            400,
+            500,
+            600
+          ]
+        },
+        {
+          "family": "GeistMono",
+          "stack": "GeistMono, ui-monospace, SFMono-Regular, \"Roboto Mono\", Menlo, Monaco, \"Liberation Mono\", \"DejaVu Sans Mono\", \"Courier New\", monospace, ui-monospace, monospace",
+          "share": 6.9,
+          "weights": [
+            400,
+            500
+          ]
+        },
+        {
+          "family": "satoshi",
+          "stack": "satoshi, \"satoshi Fallback\", system-ui, sans-serif",
+          "share": 2.4,
+          "weights": [
+            500
+          ]
+        }
+      ],
+      "scale": [
+        {
+          "size": 48,
+          "weight": 500,
+          "family": "satoshi",
+          "lineHeight": "1.15",
+          "letterSpacing": "0",
+          "tag": "h1",
+          "sample": "Turn clicks into revenue"
+        },
+        {
+          "size": 40,
+          "weight": 500,
+          "family": "satoshi",
+          "lineHeight": "1.00",
+          "letterSpacing": "0",
+          "tag": "h2",
+          "sample": "Connect with your favorite tools"
+        },
+        {
+          "size": 36,
+          "weight": 500,
+          "family": "satoshi",
+          "lineHeight": "1.11",
+          "letterSpacing": "0",
+          "tag": "h2",
+          "sample": "Built to scale"
+        },
+        {
+          "size": 30,
+          "weight": 400,
+          "family": "Inter",
+          "lineHeight": "1.38",
+          "letterSpacing": "0",
+          "tag": "p",
+          "sample": "Marketing isn't just about clicks. It's about outcomes."
+        },
+        {
+          "size": 24,
+          "weight": 400,
+          "family": "Inter",
+          "lineHeight": "1.33",
+          "letterSpacing": "0",
+          "tag": "p",
+          "sample": "“What you all have built is fantastic. I've used platforms like "
+        },
+        {
+          "size": 20,
+          "weight": 400,
+          "family": "Inter",
+          "lineHeight": "1.40",
+          "letterSpacing": "0",
+          "tag": "p",
+          "sample": "Dub is the modern link attribution platform for short links, con"
+        },
+        {
+          "size": 18,
+          "weight": 400,
+          "family": "Inter",
+          "lineHeight": "1.56",
+          "letterSpacing": "0",
+          "tag": "p",
+          "sample": "Create branded short links with superpowers: built-in QR codes, "
+        }
+      ],
+      "radii": [
+        {
+          "value": "full",
+          "count": 184
+        },
+        {
+          "value": "12px",
+          "count": 120
+        },
+        {
+          "value": "8px",
+          "count": 92
+        },
+        {
+          "value": "6px",
+          "count": 52
+        },
+        {
+          "value": "4px",
+          "count": 27
+        },
+        {
+          "value": "16px",
+          "count": 21
+        }
+      ],
+      "shadows": [
+        {
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+          "count": 22
+        },
+        {
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+          "count": 10
+        },
+        {
+          "value": "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 0px 0px 3px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+          "count": 8
+        }
+      ]
+    }
+  },
+  {
+    "slug": "astro-build",
+    "host": "astro.build",
+    "url": "https://astro.build",
+    "title": "Astro",
+    "pages": 1,
+    "frameworks": [
+      "next",
+      "astro"
+    ],
+    "clonedAt": "2026-10-21T15:52:29.179Z",
+    "scores": {
+      "desktop": 100,
+      "mobile": 100,
+      "built": null
+    },
+    "images": {
+      "thumb": "/showcase/astro-build.jpg",
+      "full": "/showcase/astro-build-full.jpg",
+      "mobile": "/showcase/astro-build-mobile.jpg"
+    },
+    "system": {
+      "pageHeight": 8905,
+      "palette": [
+        {
+          "hex": "#0c0f19",
+          "role": "Background",
+          "share": 52.1
+        },
+        {
+          "hex": "#ffffff",
+          "role": "Text",
+          "share": 10.3
+        },
+        {
+          "hex": "#bfc1c9",
+          "role": "Muted text",
+          "share": 69.9
+        },
+        {
+          "hex": "#23262d",
+          "role": "Border",
+          "share": 50.8
+        },
+        {
+          "hex": "#1a3e57",
+          "role": "Accent",
+          "share": 14.7
+        },
+        {
+          "hex": "#4bf3c8",
+          "role": "Accent",
+          "share": 2.8
+        },
+        {
+          "hex": "#ffd493",
+          "role": "Accent",
+          "share": 1.8
+        },
+        {
+          "hex": "#54b9ff",
+          "role": "Accent",
+          "share": 1
+        }
+      ],
+      "fonts": [
+        {
+          "family": "ui-sans-serif",
+          "stack": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "share": 82.4,
+          "weights": [
+            300,
+            400,
+            500,
+            600
+          ]
+        },
+        {
+          "family": "ui-monospace",
+          "stack": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+          "share": 8.4,
+          "weights": [
+            300,
+            400
+          ]
+        },
+        {
+          "family": "Obviously",
+          "stack": "Obviously, obviously-fallback, system-ui, sans-serif",
+          "share": 7.5,
+          "weights": [
+            300,
+            700
+          ]
+        }
+      ],
+      "scale": [
+        {
+          "size": 48,
+          "weight": 700,
+          "family": "Obviously",
+          "lineHeight": "1.10",
+          "letterSpacing": "0",
+          "tag": "h1",
+          "sample": "The web framework for content-driven websites"
+        },
+        {
+          "size": 36,
+          "weight": 300,
+          "family": "Obviously",
+          "lineHeight": "1.11",
+          "letterSpacing": "0",
+          "tag": "h2",
+          "sample": "is a JavaScript web framework optimized for building fast, conte"
+        },
+        {
+          "size": 30,
+          "weight": 700,
+          "family": "Obviously",
+          "lineHeight": "1.20",
+          "letterSpacing": "0",
+          "tag": "strong",
+          "sample": "Astro Islands"
+        },
+        {
+          "size": 20,
+          "weight": 700,
+          "family": "Obviously",
+          "lineHeight": "1.40",
+          "letterSpacing": "0",
+          "tag": "p",
+          "sample": "Astro"
+        },
+        {
+          "size": 18,
+          "weight": 200,
+          "family": "Inter",
+          "lineHeight": "1.50",
+          "letterSpacing": "0",
+          "tag": "p",
+          "sample": "Astro powers the world's fastest marketing sites, blogs, e-comme"
+        },
+        {
+          "size": 16,
+          "weight": 300,
+          "family": "ui-sans-serif",
+          "lineHeight": "1.50",
+          "letterSpacing": "0",
+          "tag": "a",
+          "sample": "Documentation"
+        },
+        {
+          "size": 14,
+          "weight": 400,
+          "family": "ui-monospace",
+          "lineHeight": "1.65",
+          "letterSpacing": "0",
+          "tag": "span",
+          "sample": "---"
+        }
+      ],
+      "radii": [
+        {
+          "value": "full",
+          "count": 49
+        },
+        {
+          "value": "8px",
+          "count": 32
+        },
+        {
+          "value": "12px",
+          "count": 25
+        },
+        {
+          "value": "16px",
+          "count": 21
+        },
+        {
+          "value": "4px",
+          "count": 2
+        },
+        {
+          "value": "3px",
+          "count": 2
+        }
+      ],
+      "shadows": [
+        {
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px",
+          "count": 1
+        },
+        {
+          "value": "rgba(255, 255, 255, 0) 1.6px 1.6px 3.2px 0px",
+          "count": 1
+        },
+        {
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(24, 24, 27, 0.03) 0px 5px 2px 0px, rgba(24, 24, 27, 0.1) 0px 3px 2px 0px, rgba(24, 24, 27, 0.17) 0px 1px 1px 0px, rgba(24, 24, 27, 0.2) 0px 0px 1px 0px, rgba(24, 24, 27, 0.2) 0px 0px 0px 0px",
+          "count": 1
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ui-shadcn-com",
+    "host": "ui.shadcn.com",
+    "url": "https://ui.shadcn.com",
+    "title": "shadcn/ui - The Foundation for your Design System",
+    "pages": 1,
+    "frameworks": [
+      "next",
+      "astro"
+    ],
+    "clonedAt": "2026-10-21T15:51:38.123Z",
+    "scores": {
+      "desktop": 100,
+      "mobile": 100,
+      "built": 100
+    },
+    "images": {
+      "thumb": "/showcase/ui-shadcn-com.jpg",
+      "full": "/showcase/ui-shadcn-com-full.jpg",
+      "mobile": "/showcase/ui-shadcn-com-mobile.jpg"
+    },
+    "system": {
+      "pageHeight": 1913,
+      "palette": [
+        {
+          "hex": "#ffffff",
+          "role": "Background",
+          "share": 63.7
+        },
+        {
+          "hex": "#0a0a0a",
+          "role": "Text",
+          "share": 36
+        },
+        {
+          "hex": "#737373",
+          "role": "Muted text",
+          "share": 46.7
+        },
+        {
+          "hex": "#f5f5f5",
+          "role": "Surface",
+          "share": 33.2
+        },
+        {
+          "hex": "#e5e5e5",
+          "role": "Surface",
+          "share": 1.8
+        },
+        {
+          "hex": "#f0b100",
+          "role": "Accent",
+          "share": 0
+        }
+      ],
+      "fonts": [
+        {
+          "family": "Geist",
+          "stack": "Geist, \"Geist Fallback\"",
+          "share": 100,
+          "weights": [
+            400,
+            500,
+            600
+          ]
+        }
+      ],
+      "scale": [
+        {
+          "size": 48,
+          "weight": 600,
+          "family": "Geist",
+          "lineHeight": "1.10",
+          "letterSpacing": "-2.4px",
+          "tag": "h1",
+          "sample": "The Foundation for your Design System"
+        },
+        {
+          "size": 36,
+          "weight": 500,
+          "family": "Geist",
+          "lineHeight": "1.11",
+          "letterSpacing": "0",
+          "tag": "div",
+          "sample": "$1,211.29"
+        },
+        {
+          "size": 30,
+          "weight": 600,
+          "family": "Geist",
+          "lineHeight": "1.20",
+          "letterSpacing": "0",
+          "tag": "span",
+          "sample": "$420,000"
+        },
+        {
+          "size": 24,
+          "weight": 600,
+          "family": "Geist",
+          "lineHeight": "1.33",
+          "letterSpacing": "0",
+          "tag": "span",
+          "sample": "$2500.00"
+        },
+        {
+          "size": 18,
+          "weight": 400,
+          "family": "Geist",
+          "lineHeight": "1.56",
+          "letterSpacing": "0",
+          "tag": "p",
+          "sample": "Composable, accessible components with thoughtful defaults. Buil"
+        },
+        {
+          "size": 16,
+          "weight": 500,
+          "family": "Geist",
+          "lineHeight": "1.50",
+          "letterSpacing": "0",
+          "tag": "div",
+          "sample": "Savings Targets"
+        },
+        {
+          "size": 14,
+          "weight": 400,
+          "family": "Geist",
+          "lineHeight": "1.43",
+          "letterSpacing": "0",
+          "tag": "button",
+          "sample": "Transactions"
+        }
+      ],
+      "radii": [
+        {
+          "value": "full",
+          "count": 63
+        },
+        {
+          "value": "24px",
+          "count": 18
+        },
+        {
+          "value": "18px",
+          "count": 16
+        },
+        {
+          "value": "6px",
+          "count": 16
+        },
+        {
+          "value": "8px",
+          "count": 10
+        },
+        {
+          "value": "10px",
+          "count": 7
+        }
+      ],
+      "shadows": [
+        {
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.05) 0px 0px 0px 1px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px",
+          "count": 15
+        },
+        {
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+          "count": 6
+        },
+        {
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, lab(2.75381 0 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+          "count": 1
+        }
+      ]
+    }
+  },
+  {
+    "slug": "nextjs-org",
+    "host": "nextjs.org",
+    "url": "https://nextjs.org",
+    "title": "Next.js by Vercel - The React Framework",
+    "pages": 1,
+    "frameworks": [
+      "next",
+      "astro"
+    ],
+    "clonedAt": "2026-10-21T15:50:50.080Z",
+    "scores": {
+      "desktop": 99.79,
+      "mobile": 99.99,
+      "built": 99.78
+    },
+    "images": {
+      "thumb": "/showcase/nextjs-org.jpg",
+      "full": "/showcase/nextjs-org-full.jpg",
+      "mobile": "/showcase/nextjs-org-mobile.jpg"
+    },
+    "system": {
+      "pageHeight": 6313,
+      "palette": [
+        {
+          "hex": "#fafafa",
+          "role": "Background",
+          "share": 95.5
+        },
+        {
+          "hex": "#171717",
+          "role": "Text",
+          "share": 30.6
+        },
+        {
+          "hex": "#4d4d4d",
+          "role": "Muted text",
+          "share": 66.8
+        },
+        {
+          "hex": "#e6e6e6",
+          "role": "Border",
+          "share": 53.5
+        },
+        {
+          "hex": "#0057ff",
+          "role": "Accent",
+          "share": 3.6
+        }
+      ],
+      "fonts": [
+        {
+          "family": "GeistSans",
+          "stack": "GeistSans, \"GeistSans Fallback\"",
+          "share": 99.3,
+          "weights": [
+            400,
+            450,
+            500,
+            550,
+            600
+          ]
+        },
+        {
+          "family": "Geist Mono",
+          "stack": "\"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, Monaco, \"Liberation Mono\", \"DejaVu Sans Mono\", \"Courier New\", monospace, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+          "share": 0.7,
+          "weights": [
+            400
+          ]
+        }
+      ],
+      "scale": [
+        {
+          "size": 64,
+          "weight": 450,
+          "family": "GeistSans",
+          "lineHeight": "1.00",
+          "letterSpacing": "-3.84px",
+          "tag": "h1",
+          "sample": "The React Framework for the Web"
+        },
+        {
+          "size": 56,
+          "weight": 450,
+          "family": "GeistSans",
+          "lineHeight": "1.00",
+          "letterSpacing": "-3.36px",
+          "tag": "h2",
+          "sample": "Everything you need to build great products on the web"
+        },
+        {
+          "size": 40,
+          "weight": 450,
+          "family": "GeistSans",
+          "lineHeight": "1.20",
+          "letterSpacing": "-2.4px",
+          "tag": "span",
+          "sample": "Next.js 16"
+        },
+        {
+          "size": 32,
+          "weight": 400,
+          "family": "GeistSans",
+          "lineHeight": "1.25",
+          "letterSpacing": "-1.28px",
+          "tag": "blockquote",
+          "sample": "It’s just a pity we didn’t go sooner. Next.js and Vercel make ou"
+        },
+        {
+          "size": 24,
+          "weight": 400,
+          "family": "GeistSans",
+          "lineHeight": "1.50",
+          "letterSpacing": "0",
+          "tag": "p",
+          "sample": "For . Next.js is trusted by some of the biggest names on the web"
+        },
+        {
+          "size": 18,
+          "weight": 400,
+          "family": "GeistSans",
+          "lineHeight": "1.56",
+          "letterSpacing": "0",
+          "tag": "div",
+          "sample": "Used by the world's largest companies, Next.js enables you to cr"
+        },
+        {
+          "size": 16,
+          "weight": 400,
+          "family": "GeistSans",
+          "lineHeight": "1.50",
+          "letterSpacing": "0",
+          "tag": "span",
+          "sample": "Automatic Image, Font, and Script Optimizations for improved UX "
+        }
+      ],
+      "radii": [
+        {
+          "value": "4px",
+          "count": 27
+        },
+        {
+          "value": "2px",
+          "count": 11
+        },
+        {
+          "value": "full",
+          "count": 10
+        },
+        {
+          "value": "6px",
+          "count": 5
+        },
+        {
+          "value": "8px",
+          "count": 5
+        }
+      ],
+      "shadows": [
+        {
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(235, 235, 235) 0px 0px 0px 1px",
+          "count": 5
+        },
+        {
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px",
+          "count": 2
+        },
+        {
+          "value": "rgba(0, 0, 0, 0.08) 0px 0px 0px 1px, rgba(0, 0, 0, 0.04) 0px 2px 2px 0px, rgb(250, 250, 250) 0px 0px 0px 1px",
+          "count": 1
+        }
+      ]
+    }
+  }
+]
